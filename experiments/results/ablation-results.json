@@ -1,0 +1,236 @@
+{
+  "disclaimer": "Computational reference model of K. Mars's six dynamical equations. Not a reading of any real system and not a claim of consciousness.",
+  "config": {
+    "num_features": 4,
+    "cue_sigma": 1.0,
+    "default_tau": 1.2,
+    "sweep_taus": [
+      0.6,
+      0.8,
+      1.0,
+      1.2,
+      1.5
+    ],
+    "num_seeds": 400,
+    "seed_range": "0..399",
+    "sessions": 3,
+    "steps_per_session": 4,
+    "partners": [
+      "A",
+      "B",
+      "C"
+    ],
+    "metric_definitions": {
+      "later_session_step1_reunion_rate": "Share of recognized steps on step 1 only (idx_in_session == 0) of each later session: strict first contact after a session boundary.",
+      "later_session_early_reunion_rate_steps_1_to_3": "Share of recognized steps over steps 1 to 3 (idx_in_session < 3) of each later session. By steps 2 and 3 memory may already have been rebuilt inside the new session."
+    },
+    "python_version": "3.13.5",
+    "command": "PYTHONPATH=src python3 experiments/run_reunion_ablation.py --write"
+  },
+  "primary_tau_1_2": {
+    "markov": {
+      "first_session_repeat_recognition": 0.0,
+      "later_session_recognition": 0.0,
+      "later_session_step1_reunion_rate": 0.0,
+      "later_session_early_reunion_rate_steps_1_to_3": 0.0,
+      "stranger_false_recognition": 0.0,
+      "trace_recoveries": 0
+    },
+    "session_reset": {
+      "first_session_repeat_recognition": 0.4625,
+      "later_session_recognition": 0.1459,
+      "later_session_step1_reunion_rate": 0.0,
+      "later_session_early_reunion_rate_steps_1_to_3": 0.0446,
+      "stranger_false_recognition": 0.1925,
+      "trace_recoveries": 0
+    },
+    "scribo": {
+      "first_session_repeat_recognition": 0.4625,
+      "later_session_recognition": 0.6241,
+      "later_session_step1_reunion_rate": 0.5363,
+      "later_session_early_reunion_rate_steps_1_to_3": 0.6038,
+      "stranger_false_recognition": 0.1925,
+      "trace_recoveries": 800
+    },
+    "videmus": {
+      "first_session_repeat_recognition": 0.4625,
+      "later_session_recognition": 0.6241,
+      "later_session_step1_reunion_rate": 0.5363,
+      "later_session_early_reunion_rate_steps_1_to_3": 0.6038,
+      "stranger_false_recognition": 0.1925,
+      "trace_recoveries": 0
+    }
+  },
+  "threshold_sweep": {
+    "0.6": {
+      "markov": {
+        "first_session_repeat_recognition": 0.0,
+        "later_session_recognition": 0.0,
+        "later_session_step1_reunion_rate": 0.0,
+        "later_session_early_reunion_rate_steps_1_to_3": 0.0,
+        "stranger_false_recognition": 0.0,
+        "trace_recoveries": 0
+      },
+      "session_reset": {
+        "first_session_repeat_recognition": 0.065,
+        "later_session_recognition": 0.0112,
+        "later_session_step1_reunion_rate": 0.0,
+        "later_session_early_reunion_rate_steps_1_to_3": 0.0021,
+        "stranger_false_recognition": 0.0175,
+        "trace_recoveries": 0
+      },
+      "scribo": {
+        "first_session_repeat_recognition": 0.065,
+        "later_session_recognition": 0.1037,
+        "later_session_step1_reunion_rate": 0.0762,
+        "later_session_early_reunion_rate_steps_1_to_3": 0.1017,
+        "stranger_false_recognition": 0.0175,
+        "trace_recoveries": 800
+      },
+      "videmus": {
+        "first_session_repeat_recognition": 0.065,
+        "later_session_recognition": 0.1037,
+        "later_session_step1_reunion_rate": 0.0762,
+        "later_session_early_reunion_rate_steps_1_to_3": 0.1017,
+        "stranger_false_recognition": 0.0175,
+        "trace_recoveries": 0
+      }
+    },
+    "0.8": {
+      "markov": {
+        "first_session_repeat_recognition": 0.0,
+        "later_session_recognition": 0.0,
+        "later_session_step1_reunion_rate": 0.0,
+        "later_session_early_reunion_rate_steps_1_to_3": 0.0,
+        "stranger_false_recognition": 0.0,
+        "trace_recoveries": 0
+      },
+      "session_reset": {
+        "first_session_repeat_recognition": 0.18,
+        "later_session_recognition": 0.0409,
+        "later_session_step1_reunion_rate": 0.0,
+        "later_session_early_reunion_rate_steps_1_to_3": 0.0075,
+        "stranger_false_recognition": 0.045,
+        "trace_recoveries": 0
+      },
+      "scribo": {
+        "first_session_repeat_recognition": 0.18,
+        "later_session_recognition": 0.2647,
+        "later_session_step1_reunion_rate": 0.1925,
+        "later_session_early_reunion_rate_steps_1_to_3": 0.2496,
+        "stranger_false_recognition": 0.045,
+        "trace_recoveries": 800
+      },
+      "videmus": {
+        "first_session_repeat_recognition": 0.18,
+        "later_session_recognition": 0.2647,
+        "later_session_step1_reunion_rate": 0.1925,
+        "later_session_early_reunion_rate_steps_1_to_3": 0.2496,
+        "stranger_false_recognition": 0.045,
+        "trace_recoveries": 0
+      }
+    },
+    "1.0": {
+      "markov": {
+        "first_session_repeat_recognition": 0.0,
+        "later_session_recognition": 0.0,
+        "later_session_step1_reunion_rate": 0.0,
+        "later_session_early_reunion_rate_steps_1_to_3": 0.0,
+        "stranger_false_recognition": 0.0,
+        "trace_recoveries": 0
+      },
+      "session_reset": {
+        "first_session_repeat_recognition": 0.31,
+        "later_session_recognition": 0.0906,
+        "later_session_step1_reunion_rate": 0.0,
+        "later_session_early_reunion_rate_steps_1_to_3": 0.0221,
+        "stranger_false_recognition": 0.1025,
+        "trace_recoveries": 0
+      },
+      "scribo": {
+        "first_session_repeat_recognition": 0.31,
+        "later_session_recognition": 0.4469,
+        "later_session_step1_reunion_rate": 0.3513,
+        "later_session_early_reunion_rate_steps_1_to_3": 0.4254,
+        "stranger_false_recognition": 0.1025,
+        "trace_recoveries": 800
+      },
+      "videmus": {
+        "first_session_repeat_recognition": 0.31,
+        "later_session_recognition": 0.4469,
+        "later_session_step1_reunion_rate": 0.3513,
+        "later_session_early_reunion_rate_steps_1_to_3": 0.4254,
+        "stranger_false_recognition": 0.1025,
+        "trace_recoveries": 0
+      }
+    },
+    "1.2": {
+      "markov": {
+        "first_session_repeat_recognition": 0.0,
+        "later_session_recognition": 0.0,
+        "later_session_step1_reunion_rate": 0.0,
+        "later_session_early_reunion_rate_steps_1_to_3": 0.0,
+        "stranger_false_recognition": 0.0,
+        "trace_recoveries": 0
+      },
+      "session_reset": {
+        "first_session_repeat_recognition": 0.4625,
+        "later_session_recognition": 0.1459,
+        "later_session_step1_reunion_rate": 0.0,
+        "later_session_early_reunion_rate_steps_1_to_3": 0.0446,
+        "stranger_false_recognition": 0.1925,
+        "trace_recoveries": 0
+      },
+      "scribo": {
+        "first_session_repeat_recognition": 0.4625,
+        "later_session_recognition": 0.6241,
+        "later_session_step1_reunion_rate": 0.5363,
+        "later_session_early_reunion_rate_steps_1_to_3": 0.6038,
+        "stranger_false_recognition": 0.1925,
+        "trace_recoveries": 800
+      },
+      "videmus": {
+        "first_session_repeat_recognition": 0.4625,
+        "later_session_recognition": 0.6241,
+        "later_session_step1_reunion_rate": 0.5363,
+        "later_session_early_reunion_rate_steps_1_to_3": 0.6038,
+        "stranger_false_recognition": 0.1925,
+        "trace_recoveries": 0
+      }
+    },
+    "1.5": {
+      "markov": {
+        "first_session_repeat_recognition": 0.0,
+        "later_session_recognition": 0.0,
+        "later_session_step1_reunion_rate": 0.0,
+        "later_session_early_reunion_rate_steps_1_to_3": 0.0,
+        "stranger_false_recognition": 0.0,
+        "trace_recoveries": 0
+      },
+      "session_reset": {
+        "first_session_repeat_recognition": 0.715,
+        "later_session_recognition": 0.2444,
+        "later_session_step1_reunion_rate": 0.0,
+        "later_session_early_reunion_rate_steps_1_to_3": 0.0896,
+        "stranger_false_recognition": 0.3175,
+        "trace_recoveries": 0
+      },
+      "scribo": {
+        "first_session_repeat_recognition": 0.715,
+        "later_session_recognition": 0.8181,
+        "later_session_step1_reunion_rate": 0.7462,
+        "later_session_early_reunion_rate_steps_1_to_3": 0.8037,
+        "stranger_false_recognition": 0.3175,
+        "trace_recoveries": 800
+      },
+      "videmus": {
+        "first_session_repeat_recognition": 0.715,
+        "later_session_recognition": 0.8181,
+        "later_session_step1_reunion_rate": 0.7462,
+        "later_session_early_reunion_rate_steps_1_to_3": 0.8037,
+        "stranger_false_recognition": 0.3175,
+        "trace_recoveries": 0
+      }
+    }
+  }
+}

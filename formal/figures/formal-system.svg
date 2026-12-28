@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 780" width="1000" height="780" role="img" aria-labelledby="formalTitle formalDesc">
+  <title id="formalTitle">The Videmus Loop formal system, with the memory thread</title>
+  <desc id="formalDesc">A dark companion diagram. Six rows pair each node with its equation: Videmus encounter, O t equals V of R t and I t; Cogitamus, P t equals C of O t and S t; Meminimus, S t plus 1 equals M of S t and P t; Eligimus, a t equals E of P t, S t plus 1 and constraints, with constraints drawn inside the Eligimus box; Evolvimus, R t plus 1 equals U of R t, a t and S t plus 1; Videmus reunion, O t plus 1 equals V of R t plus 1 and I t plus 1. A blue memory thread leaves Meminimus on the left, carries S t up into Cogitamus, and carries S t plus 1 down into Eligimus and Evolvimus. A green world thread carries R t from Evolvimus, where the world is updated, back up into the opening Videmus and into Evolvimus, and R t plus 1 from Evolvimus into the closing Videmus.</desc>
+
+  <rect width="1000" height="780" fill="#0a0a0f"/>
+
+  <circle cx="42" cy="18" r="1" fill="#ffffff" opacity="0.5"/>
+  <circle cx="220" cy="30" r="1.2" fill="#ffffff" opacity="0.6"/>
+  <circle cx="560" cy="40" r="0.9" fill="#ffffff" opacity="0.4"/>
+  <circle cx="800" cy="35" r="0.8" fill="#ffffff" opacity="0.3"/>
+  <circle cx="955" cy="10" r="1" fill="#ffffff" opacity="0.5"/>
+  <circle cx="75" cy="760" r="0.9" fill="#ffffff" opacity="0.4"/>
+  <circle cx="700" cy="764" r="1" fill="#ffffff" opacity="0.5"/>
+  <circle cx="940" cy="756" r="0.8" fill="#ffffff" opacity="0.4"/>
+
+  <rect x="8" y="8" width="984" height="764" rx="6" ry="6" fill="none" stroke="#3b3b6b" stroke-width="1" opacity="0.7"/>
+  <rect x="12" y="12" width="976" height="756" rx="4" ry="4" fill="none" stroke="#4f4f8f" stroke-width="0.5" opacity="0.4"/>
+  <polyline points="8,40 8,8 40,8" fill="none" stroke="#818cf8" stroke-width="1.5"/>
+  <polyline points="960,8 992,8 992,40" fill="none" stroke="#22d3ee" stroke-width="1.5"/>
+  <polyline points="8,740 8,772 40,772" fill="none" stroke="#22d3ee" stroke-width="1.5"/>
+  <polyline points="960,772 992,772 992,740" fill="none" stroke="#818cf8" stroke-width="1.5"/>
+
+  <defs>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c084fc"/>
+      <stop offset="40%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+    <marker id="arrowFlow" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#a5b4fc"/>
+    </marker>
+    <marker id="arrowMem" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="arrowWorld" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#34d399"/>
+    </marker>
+  </defs>
+
+  <text x="500" y="66" text-anchor="middle" font-family="'DejaVu Sans Mono', 'JetBrains Mono', 'Fira Code', 'Liberation Mono', ui-monospace, monospace" font-size="32" font-weight="bold" fill="url(#titleGrad)" letter-spacing="6">THE VIDĒMUS LOOP</text>
+  <text x="500" y="92" text-anchor="middle" font-family="'DejaVu Sans Mono', 'JetBrains Mono', 'Fira Code', 'Liberation Mono', ui-monospace, monospace" font-size="13" fill="#a5b4fc" letter-spacing="4">THE FORMAL SYSTEM: A RECURRENT DYNAMICAL LOOP</text>
+  <line x1="120" y1="106" x2="880" y2="106" stroke="#3b3b6b" stroke-width="0.8"/>
+
+  <rect x="190" y="130" width="200" height="64" rx="12" fill="#1a0a2e" stroke="#c084fc" stroke-width="2"/>
+  <text x="290" y="157" text-anchor="middle" font-family="'DejaVu Sans Mono', 'JetBrains Mono', 'Fira Code', 'Liberation Mono', ui-monospace, monospace" font-size="16" font-weight="bold" fill="#c084fc" letter-spacing="1">VIDĒMUS</text>
+  <text x="290" y="177" text-anchor="middle" font-family="'DejaVu Sans Mono', 'JetBrains Mono', 'Fira Code', 'Liberation Mono', ui-monospace, monospace" font-size="12" fill="#d8b4fe">we see &#183; encounter</text>
+  <text x="412" y="169" font-family="'DejaVu Sans Mono', 'JetBrains Mono', 'Fira Code', 'Liberation Mono', ui-monospace, monospace" font-size="18" fill="#e0e7ff">O<tspan baseline-shift="sub" font-size="11">t</tspan> = V(R<tspan baseline-shift="sub" font-size="11">t</tspan>, I<tspan baseline-shift="sub" font-size="11">t</tspan>)</text>
+  <line x1="290" y1="196" x2="290" y2="225" stroke="#a5b4fc" stroke-width="2" marker-end="url(#arrowFlow)"/>
+  <rect x="190" y="230" width="200" height="64" rx="12" fill="#0f0f2e" stroke="#818cf8" stroke-width="2"/>
+  <text x="290" y="257" text-anchor="middle" font-family="'DejaVu Sans Mono', 'JetBrains Mono', 'Fira Code', 'Liberation Mono', ui-monospace, monospace" font-size="16" font-weight="bold" fill="#a5b4fc" letter-spacing="1">CŌGITĀMUS</text>
+  <text x="290" y="277" text-anchor="middle" font-family="'DejaVu Sans Mono', 'JetBrains Mono', 'Fira Code', 'Liberation Mono', ui-monospace, monospace" font-size="12" fill="#a5b4fc">we think</text>
+  <text x="412" y="269" font-family="'DejaVu Sans Mono', 'JetBrains Mono', 'Fira Code', 'Liberation Mono', ui-monospace, monospace" font-size="18" fill="#e0e7ff">P<tspan baseline-shift="sub" font-size="11">t</tspan> = C(O<tspan baseline-shift="sub" font-size="11">t</tspan>, S<tspan baseline-shift="sub" font-size="11">t</tspan>)</text>
+  <line x1="290" y1="296" x2="290" y2="325" stroke="#a5b4fc" stroke-width="2" marker-end="url(#arrowFlow)"/>
+  <rect x="190" y="330" width="200" height="64" rx="12" fill="#051520" stroke="#38bdf8" stroke-width="2"/>
+  <text x="290" y="357" text-anchor="middle" font-family="'DejaVu Sans Mono', 'JetBrains Mono', 'Fira Code', 'Liberation Mono', ui-monospace, monospace" font-size="16" font-weight="bold" fill="#38bdf8" letter-spacing="1">MEMINIMUS</text>
+  <text x="290" y="377" text-anchor="middle" font-family="'DejaVu Sans Mono', 'JetBrains Mono', 'Fira Code', 'Liberation Mono', ui-monospace, monospace" font-size="12" fill="#7dd3fc">we remember</text>
+  <text x="412" y="369" font-family="'DejaVu Sans Mono', 'JetBrains Mono', 'Fira Code', 'Liberation Mono', ui-monospace, monospace" font-size="18" fill="#e0e7ff">S<tspan baseline-shift="sub" font-size="11">t+1</tspan> = M(S<tspan baseline-shift="sub" font-size="11">t</tspan>, P<tspan baseline-shift="sub" font-size="11">t</tspan>)</text>
+  <line x1="290" y1="396" x2="290" y2="425" stroke="#a5b4fc" stroke-width="2" marker-end="url(#arrowFlow)"/>
+  <rect x="190" y="430" width="200" height="80" rx="12" fill="#051a1a" stroke="#22d3ee" stroke-width="2"/>
+  <text x="290" y="457" text-anchor="middle" font-family="'DejaVu Sans Mono', 'JetBrains Mono', 'Fira Code', 'Liberation Mono', ui-monospace, monospace" font-size="16" font-weight="bold" fill="#22d3ee" letter-spacing="1">ĒLIGIMUS</text>
+  <text x="290" y="477" text-anchor="middle" font-family="'DejaVu Sans Mono', 'JetBrains Mono', 'Fira Code', 'Liberation Mono', ui-monospace, monospace" font-size="12" fill="#67e8f9">we choose</text>
+  <text x="412" y="477" font-family="'DejaVu Sans Mono', 'JetBrains Mono', 'Fira Code', 'Liberation Mono', ui-monospace, monospace" font-size="18" fill="#e0e7ff">a<tspan baseline-shift="sub" font-size="11">t</tspan> = E(P<tspan baseline-shift="sub" font-size="11">t</tspan>, S<tspan baseline-shift="sub" font-size="11">t+1</tspan>, constraints)</text>
+  <line x1="290" y1="512" x2="290" y2="535" stroke="#a5b4fc" stroke-width="2" marker-end="url(#arrowFlow)"/>
+  <rect x="190" y="540" width="200" height="64" rx="12" fill="#041a10" stroke="#34d399" stroke-width="2"/>
+  <text x="290" y="567" text-anchor="middle" font-family="'DejaVu Sans Mono', 'JetBrains Mono', 'Fira Code', 'Liberation Mono', ui-monospace, monospace" font-size="16" font-weight="bold" fill="#34d399" letter-spacing="1">ĒVOLVIMUS</text>
+  <text x="290" y="587" text-anchor="middle" font-family="'DejaVu Sans Mono', 'JetBrains Mono', 'Fira Code', 'Liberation Mono', ui-monospace, monospace" font-size="12" fill="#6ee7b7">we evolve</text>
+  <text x="412" y="579" font-family="'DejaVu Sans Mono', 'JetBrains Mono', 'Fira Code', 'Liberation Mono', ui-monospace, monospace" font-size="18" fill="#e0e7ff">R<tspan baseline-shift="sub" font-size="11">t+1</tspan> = U(R<tspan baseline-shift="sub" font-size="11">t</tspan>, a<tspan baseline-shift="sub" font-size="11">t</tspan>, S<tspan baseline-shift="sub" font-size="11">t+1</tspan>)</text>
+  <line x1="290" y1="606" x2="290" y2="635" stroke="#a5b4fc" stroke-width="2" marker-end="url(#arrowFlow)"/>
+  <rect x="190" y="640" width="200" height="64" rx="12" fill="#1a0a2e" stroke="#c084fc" stroke-width="2"/>
+  <text x="290" y="667" text-anchor="middle" font-family="'DejaVu Sans Mono', 'JetBrains Mono', 'Fira Code', 'Liberation Mono', ui-monospace, monospace" font-size="16" font-weight="bold" fill="#c084fc" letter-spacing="1">VIDĒMUS</text>
+  <text x="290" y="687" text-anchor="middle" font-family="'DejaVu Sans Mono', 'JetBrains Mono', 'Fira Code', 'Liberation Mono', ui-monospace, monospace" font-size="12" fill="#d8b4fe">we see &#183; reunion</text>
+  <text x="412" y="679" font-family="'DejaVu Sans Mono', 'JetBrains Mono', 'Fira Code', 'Liberation Mono', ui-monospace, monospace" font-size="18" fill="#e0e7ff">O<tspan baseline-shift="sub" font-size="11">t+1</tspan> = V(R<tspan baseline-shift="sub" font-size="11">t+1</tspan>, I<tspan baseline-shift="sub" font-size="11">t+1</tspan>)</text>
+
+  <rect x="200" y="480" width="180" height="24" rx="6" fill="#0a0a0f" stroke="#22d3ee" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <text x="290" y="497" text-anchor="middle" font-family="'DejaVu Sans Mono', 'JetBrains Mono', 'Fira Code', 'Liberation Mono', ui-monospace, monospace" font-size="12" fill="#67e8f9">constraints: ethical</text>
+
+  <path d="M 190 362 L 150 362 L 150 262 L 186 262" fill="none" stroke="#38bdf8" stroke-width="2.2" marker-end="url(#arrowMem)"/>
+  <path d="M 150 362 L 150 470 L 186 470" fill="none" stroke="#38bdf8" stroke-width="2.2" marker-end="url(#arrowMem)"/>
+  <path d="M 150 470 L 150 572 L 186 572" fill="none" stroke="#38bdf8" stroke-width="2.2" marker-end="url(#arrowMem)"/>
+  <text x="150" y="214" text-anchor="middle" font-family="'DejaVu Sans Mono', 'JetBrains Mono', 'Fira Code', 'Liberation Mono', ui-monospace, monospace" font-size="13" font-weight="bold" fill="#38bdf8">memory</text>
+  <text x="150" y="230" text-anchor="middle" font-family="'DejaVu Sans Mono', 'JetBrains Mono', 'Fira Code', 'Liberation Mono', ui-monospace, monospace" font-size="13" font-weight="bold" fill="#38bdf8">thread</text>
+  <text x="160" y="254" font-family="'DejaVu Sans Mono', 'JetBrains Mono', 'Fira Code', 'Liberation Mono', ui-monospace, monospace" font-size="13" fill="#7dd3fc">S<tspan baseline-shift="sub" font-size="11">t</tspan></text>
+  <text x="156" y="462" text-anchor="end" font-family="'DejaVu Sans Mono', 'JetBrains Mono', 'Fira Code', 'Liberation Mono', ui-monospace, monospace" font-size="13" fill="#7dd3fc">S<tspan baseline-shift="sub" font-size="11">t+1</tspan></text>
+  <text x="156" y="564" text-anchor="end" font-family="'DejaVu Sans Mono', 'JetBrains Mono', 'Fira Code', 'Liberation Mono', ui-monospace, monospace" font-size="13" fill="#7dd3fc">S<tspan baseline-shift="sub" font-size="11">t+1</tspan></text>
+
+  <path d="M 104 138 L 104 162 L 186 162" fill="none" stroke="#34d399" stroke-width="2.2" marker-end="url(#arrowWorld)"/>
+  <path d="M 104 138 L 104 618 L 340 618 L 340 608" fill="none" stroke="#34d399" stroke-width="2.2" marker-end="url(#arrowWorld)"/>
+  <path d="M 372 604 L 372 624 L 760 624 L 760 716 L 290 716 L 290 708" fill="none" stroke="#34d399" stroke-width="2.2" marker-end="url(#arrowWorld)"/>
+  <text x="76" y="130" font-family="'DejaVu Sans Mono', 'JetBrains Mono', 'Fira Code', 'Liberation Mono', ui-monospace, monospace" font-size="14" font-weight="bold" fill="#34d399">world R<tspan baseline-shift="sub" font-size="11">t</tspan></text>
+  <text x="348" y="614" font-family="'DejaVu Sans Mono', 'JetBrains Mono', 'Fira Code', 'Liberation Mono', ui-monospace, monospace" font-size="13" fill="#6ee7b7">R<tspan baseline-shift="sub" font-size="11">t</tspan></text>
+  <text x="752" y="690" text-anchor="end" font-family="'DejaVu Sans Mono', 'JetBrains Mono', 'Fira Code', 'Liberation Mono', ui-monospace, monospace" font-size="13" fill="#6ee7b7">R<tspan baseline-shift="sub" font-size="11">t+1</tspan></text>
+
+  <line x1="60" y1="726" x2="940" y2="726" stroke="#1e1e3f" stroke-width="0.8"/>
+  <text x="500" y="752" text-anchor="middle" font-family="'DejaVu Sans Mono', 'JetBrains Mono', 'Fira Code', 'Liberation Mono', ui-monospace, monospace" font-size="13" fill="#c7d2fe">S<tspan baseline-shift="sub" font-size="11">t</tspan> is the memory state. R<tspan baseline-shift="sub" font-size="11">t</tspan> is the world, updated by action. constraints is the ethical term inside E.</text>
+</svg>
