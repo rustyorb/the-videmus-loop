@@ -1,0 +1,91 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/rustyorb/the-videmus-loop/spec/trace.schema.json",
+  "title": "Videmus Loop Scribo Trace Artifact",
+  "description": "Serialized external memory inscription (Scribo, ut inveniar) written into world state R_t so relational continuity can cross a session discontinuity.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "trace_id",
+    "writer",
+    "intended_reader",
+    "session_id",
+    "step_index",
+    "created_at",
+    "memory_state",
+    "constraints_applied",
+    "open_items",
+    "content_sha256"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0.0"
+    },
+    "trace_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "writer": {
+      "type": "string",
+      "minLength": 1
+    },
+    "intended_reader": {
+      "type": "string",
+      "minLength": 1
+    },
+    "session_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "step_index": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "created_at": {
+      "type": "string",
+      "minLength": 1,
+      "description": "ISO-8601 timestamp or deterministic logical clock string."
+    },
+    "memory_state": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["known", "counts", "revoked_consent"],
+      "properties": {
+        "known": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "array",
+            "items": { "type": "number" },
+            "minItems": 1
+          }
+        },
+        "counts": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "integer",
+            "minimum": 1
+          }
+        },
+        "revoked_consent": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+    "constraints_applied": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "open_items": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "content_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$",
+      "description": "SHA-256 hex digest of canonical JSON encoding of memory_state."
+    }
+  }
+}

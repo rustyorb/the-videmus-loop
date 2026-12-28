@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "videmus"
+version = "0.2.0"
+description = "Zero-dependency Python reference implementation of The Vidēmus Loop formal system and Scrībō trace protocol"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "CC-BY-4.0" }
+authors = [
+  { name = "K. Mars" }
+]
+keywords = ["videmus-loop", "dynamical-systems", "cybernetics", "agent-memory", "protocol"]
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["src"]
